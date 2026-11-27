@@ -31,9 +31,14 @@ class FizzBuzzerTest {
 	
 	@Test
 	void testTroisiemeJoueur() {
-		fb.play();
-		fb.play();
+		preshot(2);
 		assertEquals("Fizz", fb.play());
+	}
+	
+	@Test
+	void testQuatriemeJoueur() {
+	preshot(3);
+	assertEquals("4", fb.play());
 	}
 
 	private void preshot(int nbTurn) {
